@@ -1,0 +1,14 @@
+<Bindings>
+  <Binding name="CLICK VenomButton16:LeftButton" header="VENOM" category="ADDONS"/>
+  <Binding name="CLICK VenomButton17:LeftButton" category="ADDONS"/>
+  <Binding name="CLICK VenomStealth:LeftButton" category="ADDONS"/>
+  <Binding name="VENOM_SET1" category="ADDONS">
+    if Venom then Venom.LoadSet(1) end
+  </Binding>
+  <Binding name="VENOM_SET2" category="ADDONS">
+    if Venom then Venom.LoadSet(2) end
+  </Binding>
+  <Binding name="VENOM_SET3" category="ADDONS">
+    if Venom then Venom.LoadSet(3) end
+  </Binding>
+</Bindings>

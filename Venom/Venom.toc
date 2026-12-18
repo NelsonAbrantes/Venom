@@ -1,0 +1,9 @@
+## Interface: 120100, 16001
+## Title: |cff7ee05aVenom|r
+## Notes: Rogue poisons in one click: a button for each weapon with its poison and time left. For WoW: Forever.
+## Author: Rethz
+## IconTexture: Interface\Icons\Trade_BrewPoison
+## Version: 0.1.0
+## SavedVariables: VenomDB
+
+Venom.lua
